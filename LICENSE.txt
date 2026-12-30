@@ -1,0 +1,24 @@
+Copyright (c) 2026 now,labs. All rights reserved.
+
+[한국어]
+이 게임의 코드, 화면 구성, 글, 캐릭터 모형과 그림, 음악 편집본은 누구나 플레이할 수 있게
+공개한 것이며, 재사용을 허락한 것이 아닙니다. 사전 서면 허락 없이 전부 또는 일부를
+복제, 수정, 재배포하거나 다른 사이트와 앱에 올릴 수 없습니다.
+게임을 소개하는 글과 영상에 화면을 쓰거나 원래 주소를 연결하는 것은 괜찮습니다.
+따로 맺은 계약이 있으면 그 계약을 따릅니다.
+아래 외부 재료에는 각자의 사용 조건이 적용되며, 이 안내가 그 권리를 줄이지 않습니다.
+
+[English]
+This game is published so that anyone can play it. That is not a licence to reuse it.
+You may not copy, modify, redistribute or re-host the code, screen design, text, character
+models, images or music edit, in whole or in part, without prior written permission.
+Showing gameplay in articles or videos and linking to the original page are welcome.
+Where a separate agreement exists, that agreement applies.
+The third-party materials below remain under their own terms, which this notice does not limit.
+
+Third-party materials
+- three.js: MIT (vendor/THREE_LICENSE.txt)
+- Black Han Sans, Pretendard: SIL Open Font License 1.1 (vendor/FONT_LICENSE.txt)
+- Body base shape: MakeHuman, CC0
+- Face base shape: VRoid Studio sample model by pixiv, CC0
+- Some character motions: Adobe Mixamo, embedded in this game and not offered for separate use
